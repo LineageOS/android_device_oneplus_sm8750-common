@@ -2118,5 +2118,11 @@
                        0x41000000, 6, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 2, 0x40CE0200, 0x0023000A,
                        0x40808000, 600000, 0x40808200, 800000" />
 
+        <!-- Expensive Rendering -->
+        <!-- GPU - min clock 342 MHz -->
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="sun"
+            Resources="0x4280C000, 342" />
+
     </PerfBoost>
 </BoostConfigs>
