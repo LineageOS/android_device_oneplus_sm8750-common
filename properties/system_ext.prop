@@ -32,6 +32,7 @@ persist.vendor.dpm.feature=11
 
 # GPS
 persist.backup.ntpServer=0.pool.ntp.org
+persist.vendor.sys.location.xtra.native_download=false
 
 # Horae
 persist.sys.horae.enable=1
