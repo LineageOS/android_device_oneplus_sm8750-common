@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d12a7b7c_c553ee7b",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 10
+      },
+      "lineNbr": 477,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-22T11:26:50Z",
+      "side": 1,
+      "message": "We don\u0027t have vendor/etc/media_profiles_sun.xml. Since this might be a bit more SoC specific, maybe we need to decommonize odm/etc/camera/media_profiles.xml?",
+      "range": {
+        "startLine": 477,
+        "startChar": 0,
+        "endLine": 477,
+        "endChar": 37
+      },
+      "revId": "be4d0d6145e8ef3b85630ef332399c06e9997be1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
