@@ -94,6 +94,30 @@
       },
       "revId": "be4d0d6145e8ef3b85630ef332399c06e9997be1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1a863be_96e65b18",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 10
+      },
+      "lineNbr": 477,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-22T16:39:50Z",
+      "side": 1,
+      "message": "Can or actually use? As I wrote, we don\u0027t have sun config either.",
+      "parentUuid": "1159b038_0c0011d3",
+      "range": {
+        "startLine": 477,
+        "startChar": 0,
+        "endLine": 477,
+        "endChar": 37
+      },
+      "revId": "be4d0d6145e8ef3b85630ef332399c06e9997be1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
