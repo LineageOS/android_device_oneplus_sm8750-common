@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 13 (CPH2653_16.0.10.600(EX01)).
+## are from OnePlus 13 (CPH2653_17.0.0.102(EX01)).
 
 # CNE
 vendor/app/CACertService/CACertService.apk
@@ -74,7 +74,7 @@ vendor/lib64/vendor.qti.latencyaidlservice-V1-ndk.so
 odm/etc/init/android.hardware.contexthub-service.qmi.rc
 odm/etc/vintf/manifest/android.hardware.contexthub-service.qmi.xml
 vendor/bin/hw/android.hardware.contexthub-service.qmi
-vendor/etc/chre/preloaded_nanoapps.json
+vendor/etc/chre/qcom/sm8750/oplus_continuity_sm8750.napp_header
 
 # Data
 vendor/bin/adpl
@@ -272,7 +272,7 @@ system_ext/lib64/lib-imsvideocodec.so
 system_ext/lib64/lib-imsvt.so
 system_ext/lib64/lib-imsvtextutils.so
 system_ext/lib64/lib-imsvtutils.so
-system_ext/lib64/libimscamera_jni.so;SYMLINK=system_ext/priv-app/ims/lib/arm64/libimscamera_jni.so
+system_ext/lib64/libSurfaceUtil_jni.so;SYMLINK=system_ext/priv-app/ims/lib/arm64/libSurfaceUtil_jni.so
 system_ext/lib64/libimsmedia_jni.so;SYMLINK=system_ext/priv-app/ims/lib/arm64/libimsmedia_jni.so
 system_ext/lib64/vendor.qti.ImsRtpService-V1-ndk.so
 system_ext/lib64/vendor.qti.ImsRtpService-V2-ndk.so
@@ -349,18 +349,19 @@ odm/etc/plugin_config.xml
 odm/lib64/lib-virtual-modem-protos.so
 odm/lib64/libcommcenterfw.so
 odm/lib64/libcommcenterutils.so
+odm/lib64/libcryptoapis.so
 odm/lib64/libdmtp-protos-lite.so
 odm/lib64/libdmtp.so
 odm/lib64/libdmtpclient.so
 odm/lib64/libimsortcapis.so
+odm/lib64/libipc-framework.so
+odm/lib64/libipcapis.so
 odm/lib64/libmindroid-app.so
 odm/lib64/libmindroid-framework.so
 odm/lib64/libortc_so.so
 odm/lib64/libqti-radio-service.so
-odm/lib64/libradio-service.so
 odm/lib64/libradioapis.so
 odm/lib64/librfapis.so
-odm/lib64/libsubsys-service.so
 odm/lib64/libsubsys-utils.so
 odm/lib64/libvasapi.so
 system_ext/app/QtiTelephonyService/QtiTelephonyService.apk
