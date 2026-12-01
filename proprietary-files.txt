@@ -212,15 +212,7 @@ vendor/etc/display/DPU1240.xml
 vendor/etc/display/DPU12__.xml
 vendor/etc/display/DPU9__.xml
 vendor/etc/display/advanced_sf_offsets.xml
-vendor/etc/display/camera_alignments.json
-vendor/etc/display/cpu_alignments.json
-vendor/etc/display/default_alignments.json
-vendor/etc/display/display_alignments.json
-vendor/etc/display/formats.json
-vendor/etc/display/graphics_alignments.json
 vendor/etc/display/pipe_config_DPU11__.xml
-vendor/etc/display/ubwc_alignments.json
-vendor/etc/display/video_alignments.json
 
 # Display features
 odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service
