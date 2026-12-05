@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 13 (CPH2653_17.0.0.102(EX01)).
+## are from OnePlus 13 (CPH2653_17.0.1.202(EX01)).
 
 # CNE
 vendor/app/CACertService/CACertService.apk
@@ -178,16 +178,15 @@ vendor/bin/engine-service
 vendor/bin/loc_launcher
 vendor/bin/lowi-server
 vendor/bin/mlid
-vendor/bin/qsap_location
 vendor/bin/slim_daemon
 vendor/bin/xtra-daemon
 vendor/bin/xtwifi-client
 vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc
 vendor/etc/init/loc-launcher.rc
-vendor/etc/init/vendor.qsap.location.rc
+vendor/etc/init/lowi-server.rc
+vendor/etc/init/xtra-daemon.rc
 vendor/etc/seccomp_policy/gnss@2.0-base.policy
 vendor/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy
-vendor/etc/seccomp_policy/gnss@2.0-qsap-location.policy
 vendor/etc/seccomp_policy/gnss@2.0-xtra-daemon.policy
 vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy
 vendor/etc/vintf/manifest/android.hardware.gnss-aidl-service-qti.xml
@@ -361,6 +360,7 @@ odm/lib64/libortc_so.so
 odm/lib64/libqti-radio-service.so
 odm/lib64/libradioapis.so
 odm/lib64/librfapis.so
+odm/lib64/libsml.so
 odm/lib64/libsubsys-utils.so
 odm/lib64/libvasapi.so
 system_ext/app/QtiTelephonyService/QtiTelephonyService.apk
