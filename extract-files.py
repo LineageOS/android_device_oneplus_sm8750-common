@@ -39,7 +39,7 @@ def lib_fixup_compat_suffix(lib: str, *args, **kwargs):
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     (
-        'vendor.oplus.hardware.subsys_radio-V1-ndk',
+        'vendor.oplus.hardware.subsys_radio-V2-ndk',
     ): lib_fixup_compat_suffix,
     (
         'vendor.qti.ImsRtpService-V1-ndk',
@@ -81,9 +81,6 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|google_video).*\n', '')
         .regex_replace('media_codecs_vendor_audio', 'media_codecs_dolby_vision'),
-    'vendor/etc/seccomp_policy/gnss@2.0-qsap-location.policy': blob_fixup()
-        .add_line_if_missing('sched_get_priority_min: 1')
-        .add_line_if_missing('sched_get_priority_max: 1'),
     (
         'vendor/lib64/libVoiceSdk.so',
         'vendor/lib64/libcapiv2uvvendor.so',
