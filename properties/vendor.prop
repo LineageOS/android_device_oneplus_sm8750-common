@@ -17,9 +17,8 @@ ro.audio.flinger_standbytime_ms=1000
 ro.audio.monitorRotation=1
 ro.audio.spatializer_enabled=true
 vendor.audio.adm.buffering.ms=2
-vendor.audio.c2.preferred=true
-vendor.audio.compress_capture.aac=true
-vendor.audio.compress_capture.enabled=true
+vendor.audio.compress_capture.aac=false
+vendor.audio.compress_capture.enabled=false
 vendor.audio.feature.a2dp_offload.enable=true
 vendor.audio.feature.hfp.enable=true
 vendor.audio.feature.kpi_optimize.enable=true
@@ -35,8 +34,6 @@ vendor.audio.use.sw.alac.decoder=true
 vendor.audio.use.sw.ape.decoder=true
 vendor.audio.use.sw.mpegh.decoder=true
 vendor.audio.volume.headset.gain.depcal=true
-vendor.qc2audio.per_frame.flac.dec.enabled=true
-vendor.qc2audio.suspend.enabled=true
 
 # Bluetooth
 bluetooth.device.class_of_device=90,2,12
@@ -211,7 +208,6 @@ ro.incremental.enable=yes
 ro.hardware.keystore_desede=true
 
 # Media
-debug.c2.use_dmabufheaps=1
 debug.stagefright.c2inputsurface=-1
 media.c2.hal.selection=aidl
 media.stagefright.audio.deep=false
