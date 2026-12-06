@@ -348,7 +348,6 @@ PRODUCT_PACKAGES += \
 
 ifneq ($(TARGET_IS_TABLET),true)
 PRODUCT_PACKAGES += \
-    CarrierConfigResCommon \
     FrameworksResTargetPhone \
     NfcResCommon_Sys
 endif
