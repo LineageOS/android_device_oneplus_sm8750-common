@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df345cdc_1b7477b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30975
+      },
+      "writtenOn": "2026-12-15T20:05:16Z",
+      "side": 1,
+      "message": "We did similar fix for 8850 I83102adfd7de5edcbdc586dd3fe18300c9f62112",
+      "revId": "0de28ef7e3a6a1159a9508cdee98098a995c13ff",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
