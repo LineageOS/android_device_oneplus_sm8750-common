@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "b8024b6a_ce7710cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38131
+      },
+      "writtenOn": "2026-12-15T13:45:16Z",
+      "side": 1,
+      "message": "Well, here\u0027s the thing. On OnePlus devices which supports RKP, if you don\u0027t provision an empty keybox, TEE-based attestation won\u0027t work at all due to the lack of attestation keys.\n\nHowever, if you do, Remote Key Provisioning (RKP) will work as expected, and you\u0027ll be able to pass BASIC integrity.",
+      "parentUuid": "d9f05953_789fa0a4",
+      "revId": "847d661973456e7d592959bbc0fc81397c57fe6c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "1d879312_6e8a1c37",
         "filename": "properties/product.prop",
         "patchSetId": 1
