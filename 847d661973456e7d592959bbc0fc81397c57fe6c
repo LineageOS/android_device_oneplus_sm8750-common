@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d879312_6e8a1c37",
+        "filename": "properties/product.prop",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-15T13:24:52Z",
+      "side": 1,
+      "message": "iirc this property is obsolete since a few versions, rkpd should be enabled by default",
+      "revId": "847d661973456e7d592959bbc0fc81397c57fe6c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
