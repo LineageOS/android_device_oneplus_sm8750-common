@@ -34,6 +34,24 @@
       "parentUuid": "df345cdc_1b7477b6",
       "revId": "0de28ef7e3a6a1159a9508cdee98098a995c13ff",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73e73eb7_f2790423",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-15T20:08:13Z",
+      "side": 1,
+      "message": "That commit message is strange, though. I prefer to keep this change.",
+      "parentUuid": "2209ac58_8d47f711",
+      "revId": "0de28ef7e3a6a1159a9508cdee98098a995c13ff",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
