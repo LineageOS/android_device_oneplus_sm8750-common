@@ -16,6 +16,24 @@
       "message": "is it really okay not to ship it, given that qssi17 moved imsvt to `imsvtdaemon`?",
       "revId": "770187070d223587fb012bc488f9c69989c6fdcd",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41a6c3c2_91794b49",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-20T16:09:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c71bbbb8_f27f772a",
+      "revId": "770187070d223587fb012bc488f9c69989c6fdcd",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
