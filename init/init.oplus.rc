@@ -6,6 +6,14 @@
 import /odm/etc/init/hw/init.oplus.display.rc
 import /odm/etc/init/hw/init.oplus.wifi.rc
 
+on boot
+    # Key attestation
+    setprop ro.product.model_for_attestation ${ro.product.odm.model}
+    setprop ro.product.brand_for_attestation ${ro.product.odm.brand}
+    setprop ro.product.name_for_attestation ${ro.product.odm.name}
+    setprop ro.product.device_for_attestation ${ro.product.odm.device}
+    setprop ro.product.manufacturer_for_attestation ${ro.product.odm.manufacturer}
+
 on fs
     # Update touchpanel firmware in case we ship newer firmware in /odm
     write /proc/touchpanel/tp_fw_update 0
