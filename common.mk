@@ -78,7 +78,8 @@ PRODUCT_PACKAGES += \
     libaudioaidlcommon.vendor \
     libaudioutils_shim \
     libmediautils_vendor.vendor \
-    libmemunreachable.vendor
+    libmemunreachable.vendor \
+    qti-audio-types-aidl-V1-ndk.vendor
 
 AUDIO_HAL_DIR := hardware/qcom-caf/sm8750/audio/primary-hal
 CONFIG_HAL_SRC_DIR := $(AUDIO_HAL_DIR)/configs/sun
