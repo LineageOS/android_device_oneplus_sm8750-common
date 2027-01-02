@@ -772,6 +772,12 @@ vendor/etc/sensors/config/sns_wrist_pedo.json
 vendor/etc/sensors/sns_odp_config
 vendor/etc/sensors/sns_reg_config
 
+# SSR
+vendor/bin/ssr_diag
+vendor/bin/ssr_setup
+vendor/bin/subsystem_ramdump
+vendor/lib64/libsubsystem_control.so
+
 # Synx
 vendor/lib64/libos.so
 vendor/lib64/libsynx.so
